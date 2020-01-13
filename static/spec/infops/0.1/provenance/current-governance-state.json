@@ -1,0 +1,104 @@
+{
+  "recordType": "NON_NORMATIVE_E0_DERIVED_CURRENT_STATE_PROJECTION",
+  "schemaStatus": "LOCAL_EDITORIAL_RECORD_NOT_NORMATIVE_SCHEMA",
+  "activity": "INFOPS-0.1-AC02-CB06-V03-R01",
+  "recordStatus": "ISOLATED_PREPARED_AWAITING_OWNER_DISPOSITION",
+  "preparedDate": "2019-11-28",
+  "isAuthoritativeGovernanceLedger": false,
+  "referenceArtifacts": {
+    "ownerDesignatedBaseline": {
+      "filename": "infops-28-11.zip",
+      "sha256": "f25054398f3ed618294adecee133c1db49f4dcc9b44e15d87db9937c9aca3393"
+    },
+    "acceptedCorrectedE0Candidate": {
+      "filename": "INFOPS-0.1-AC02-CB06-R01-isolated-source-sidebar-fixed.zip",
+      "sha256": "1bc89a362093999b967226bc722d873210defbd2e386da8b242eb42dbfe3373d",
+      "ownerAcceptance": "AC02-CB06-V02 ACCEPT"
+    },
+    "historicalManifest": "source-manifest.json",
+    "historicalVerification": "verification-status.json"
+  },
+  "historicalPreparation": {
+    "activity": "AC02-CB06-R01",
+    "statusAtPreparation": "ISOLATED_REVISED_CANDIDATE_AWAITING_OWNER_DISPOSITION",
+    "buildRunDuringPreparation": false,
+    "originalRecordsUnchanged": true
+  },
+  "ownerEvents": [
+    {
+      "activity": "AC02-CB05-A01",
+      "disposition": "APPROVE",
+      "effect": "E0_DOCS_STATIC_SEPARATION_DESIGN"
+    },
+    {
+      "activity": "AC02-CB06-R01",
+      "disposition": "ACCEPT",
+      "effect": "ISOLATED_REVISED_E0_CANDIDATE"
+    },
+    {
+      "activity": "AC02-CB06-V01",
+      "disposition": "APPROVE",
+      "effect": "OWNER_ATTESTED_BUILD_RENDER_NAVIGATION_PASS"
+    },
+    {
+      "activity": "AC02-CB06-V02",
+      "disposition": "ACCEPT",
+      "effect": "CORRECTED_E0_DOCUMENTATION_CANDIDATE"
+    },
+    {
+      "activity": "AC02-CB06-V03",
+      "disposition": "APPROVE",
+      "effect": "METADATA_RECONCILIATION_DESIGN_ONLY"
+    }
+  ],
+  "derivedCurrentPackageStatus": "ACCEPTED_CORRECTED_NON_NORMATIVE_E0_DOCUMENTATION_CANDIDATE",
+  "technicalVerification": {
+    "build": "PASS_OWNER_ATTESTED",
+    "rendering": "PASS_OWNER_ATTESTED",
+    "navigation": "PASS_OWNER_ATTESTED",
+    "independentBrowser": "NOT_EXECUTED",
+    "individualStructuredArtifactURLs": "NOT_SEPARATELY_VERIFIED",
+    "PV01_PV12": "UNEXECUTED_AS_COMPLETE_SUITE",
+    "IR01_IR10": "UNEXECUTED_AS_COMPLETE_SUITE",
+    "E1E2ProductExecutions": 0,
+    "liveDeploymentParity": "NOT_VERIFIED"
+  },
+  "sourceFidelity": {
+    "AP01_AP04": "NOT_ESTABLISHED",
+    "historicalAP05CompleteSource": "NOT_VERIFIED",
+    "AP05_RC01": "ACCEPTED_DISTINCT_NON_NORMATIVE_E0_SUCCESSOR",
+    "CB01ParagraphFidelity": "NOT_VERIFIED",
+    "manifestJSONHashCoverage": "INCOMPLETE",
+    "manifestSelfHash": "NOT_SELF_REPORTED"
+  },
+  "governance": {
+    "WH01_WA01_WA05": "ACCEPTED_PROVISIONAL_E0",
+    "ProfileC": "PREFERRED_E0_CANDIDATE_WITH_OPEN_HOLDS",
+    "FC01_FC04": "OPEN_FC02_COUNTEREXAMPLE_RETAINED",
+    "CQ01_CQ05": "OPEN",
+    "RD01_RD06": "OPEN",
+    "propositionModelsABC": "UNSELECTED",
+    "originalS04": "NOT_CLOSED",
+    "firstPass": "ACTIVE_NOT_CLOSED",
+    "secondPass": "NOT_STARTED",
+    "R0": "E0_DESIGN_ONLY",
+    "R1": "NOT_ESTABLISHED",
+    "R2": "NOT_VERIFIED",
+    "R3": "NOT_AUTHORIZED",
+    "MRSApprovedDecisions": 59,
+    "MRSApprovedFindings": 700,
+    "normativeRelease": "NOT_AUTHORIZED"
+  },
+  "observations": {
+    "V02_D01": "RETAINED_PENDING_OWNER_REVIEW_OF_ADDITIVE_PROJECTION",
+    "V03_O01": "RETAINED_PENDING_OWNER_REVIEW_OF_ADDITIVE_PROJECTION",
+    "V03_O02": "OPEN_JSON_HASH_COVERAGE",
+    "otherInherited": "RETAINED_UNCHANGED"
+  },
+  "publication": {
+    "liveRepositoryModification": "NONE_FROM_THIS_ACTIVITY",
+    "deployment": "NOT_AUTHORIZED",
+    "currentPackageArtifactCreation": "ISOLATED_ADDITIVE_ONLY",
+    "ownerDispositionForThisArtifact": "PENDING"
+  }
+}
