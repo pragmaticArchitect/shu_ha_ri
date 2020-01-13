@@ -1,0 +1,141 @@
+{
+  "status": "E0_ILLUSTRATIVE_CANONICAL_RECONCILIATION",
+  "baseline": {
+    "canonicalNodeCount": 36,
+    "canonicalRelationshipCount": 38,
+    "existingSourceScenarioIds": [
+      "direct",
+      "access",
+      "mismatch",
+      "composition",
+      "change"
+    ]
+  },
+  "scenarios": {
+    "access": {
+      "id": "access",
+      "name": "Access and entitlement",
+      "description": "Includes independent access determination; no implied grant.",
+      "canonicalNodeRefs": [
+        "request",
+        "access",
+        "policy-authority",
+        "entitlement-authority",
+        "access-decision",
+        "contract-id"
+      ],
+      "canonicalRelationshipRefs": [
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17"
+      ],
+      "provenance": "VR-D06 approved scenario subject; projection manifest reconciliationScenarios; canonical links from IPConsumptionFlow.ts",
+      "status": "ILLUSTRATIVE_E0"
+    },
+    "discovery": {
+      "id": "discovery",
+      "name": "Discovery and selection",
+      "description": "Discovery and selection do not prove suitability or entitlement.",
+      "canonicalNodeRefs": [
+        "intent",
+        "discover",
+        "resolve",
+        "catalog",
+        "evaluate",
+        "resolution-set",
+        "product-id"
+      ],
+      "canonicalRelationshipRefs": [
+        "R01",
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "provenance": "VR-D06 approved scenario subject; projection manifest reconciliationScenarios; canonical links from IPConsumptionFlow.ts",
+      "status": "ILLUSTRATIVE_E0"
+    },
+    "direct-consumption": {
+      "id": "direct-consumption",
+      "name": "Direct consumption",
+      "description": "Eligible consumption is illustrative, not an actual occurrence.",
+      "canonicalNodeRefs": [
+        "consume",
+        "deliver",
+        "cep",
+        "interface-binding",
+        "product-id",
+        "contract-id",
+        "invocation"
+      ],
+      "canonicalRelationshipRefs": [
+        "R19",
+        "R21",
+        "R22",
+        "R23"
+      ],
+      "provenance": "VR-D06 approved scenario subject; projection manifest reconciliationScenarios; canonical links from IPConsumptionFlow.ts",
+      "status": "ILLUSTRATIVE_E0"
+    },
+    "outcome-evidence": {
+      "id": "outcome-evidence",
+      "name": "Evidence and value",
+      "description": "No E1/E2 evidence is established by this focus.",
+      "canonicalNodeRefs": [
+        "deliver",
+        "information-occurrence",
+        "assessment",
+        "evidence-service",
+        "outcome",
+        "observe"
+      ],
+      "canonicalRelationshipRefs": [
+        "R25",
+        "R26",
+        "R28"
+      ],
+      "provenance": "VR-D06 approved scenario subject; projection manifest reconciliationScenarios; canonical links from IPConsumptionFlow.ts",
+      "status": "ILLUSTRATIVE_E0"
+    },
+    "composition": {
+      "id": "composition",
+      "name": "Governed multi-Product consumption",
+      "description": "Composition is not automatic Compound Product qualification.",
+      "canonicalNodeRefs": [
+        "composition",
+        "compound",
+        "prod-authority",
+        "contract-id",
+        "consume",
+        "interface-binding"
+      ],
+      "canonicalRelationshipRefs": [
+        "R35",
+        "R36"
+      ],
+      "provenance": "VR-D06 approved scenario subject; projection manifest reconciliationScenarios; canonical links from IPConsumptionFlow.ts",
+      "status": "ILLUSTRATIVE_E0"
+    },
+    "conditional-pdep": {
+      "id": "conditional-pdep",
+      "name": "Unmet need and conditional PDEP",
+      "description": "Alternatives, defer/stop and optional PDEP remain independently governed.",
+      "canonicalNodeRefs": [
+        "resolution-set",
+        "feedback",
+        "reentry",
+        "pdep",
+        "handoff"
+      ],
+      "canonicalRelationshipRefs": [
+        "R30",
+        "R32",
+        "R33"
+      ],
+      "provenance": "VR-D06 approved scenario subject; projection manifest reconciliationScenarios; canonical links from IPConsumptionFlow.ts",
+      "status": "ILLUSTRATIVE_E0"
+    }
+  }
+}

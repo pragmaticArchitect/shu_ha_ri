@@ -1,0 +1,584 @@
+{
+  "activity": "ACT2-VR-D09-D08",
+  "classification": "EXPERIMENTAL_E0",
+  "status": "ISOLATED_PACKAGE_PREPARED_OWNER_REVIEW_PENDING",
+  "criterionCount": 90,
+  "criteria": [
+    {
+      "id": "PC-AC01",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC02",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC03",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC04",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC05",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC06",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC07",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC08",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC09",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC10",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC11",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC12",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC13",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC14",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC15",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "PC-AC16",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC01",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC02",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC03",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC04",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC05",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC06",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC07",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC08",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC09",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC10",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC11",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-G0-AC12",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC01",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC02",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC03",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC04",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC05",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC06",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC07",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC08",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC09",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC10",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC11",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SA-AC12",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC01",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC02",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC03",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC04",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC05",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC06",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC07",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC08",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC09",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC10",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC11",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC12",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC13",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-SC-AC14",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC01",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC02",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC03",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC04",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC05",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC06",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC07",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC08",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC09",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC10",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC11",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-XV-AC12",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC01",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC02",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC03",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC04",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC05",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC06",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC07",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC08",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC09",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC10",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC11",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-AC12",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC01",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC02",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC03",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC04",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC05",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC06",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC07",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC08",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC09",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC10",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC11",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    },
+    {
+      "id": "VR-D09-VI-AC12",
+      "status": "NOT_VERIFIED",
+      "reason": "Complete end-to-end criterion evidence not established; static checks are separately recorded, not substitutes for browser and independent review."
+    }
+  ],
+  "engineeringGates": {
+    "VI-G1": "PASS",
+    "VI-G2": "NOT_VERIFIED",
+    "VI-G3": "PASS",
+    "VI-G4": "NOT_VERIFIED",
+    "VI-G5": "NOT_VERIFIED",
+    "VI-G6": "NOT_VERIFIED",
+    "VI-G7": "PASS"
+  },
+  "staticChecks": {
+    "canonical_source_unchanged": "PASS",
+    "canonical_manifest_unchanged": "PASS",
+    "canonical_nodes_36": "PASS",
+    "canonical_relationships_38": "PASS",
+    "six_scenarios": "PASS",
+    "six_scenario_order": "PASS",
+    "scenario_node_integrity": "PASS",
+    "scenario_edge_integrity": "PASS",
+    "scenario_edge_endpoint_integrity": "PASS",
+    "no_new_projection_edges": "PASS",
+    "spec_c_annotation_ids": "PASS",
+    "persona_experience_scenario_independent": "PASS",
+    "g0_redundant_control_removed": "PASS",
+    "scenario_selector_renamed": "PASS",
+    "moment_scenario_both_focus": "PASS",
+    "non_color_indicators": "PASS",
+    "edge_focus_uses_canonical_relationship_refs": "PASS",
+    "existing_view_routes": "PASS",
+    "existing_view_sizes": "PASS",
+    "g0_sa_source_annotations_retained": "PASS",
+    "e0_caution": "PASS",
+    "typescript_tsx_transpile": "PASS",
+    "guarded_dry_run": "PASS",
+    "guard_rejects_tamper": "PASS"
+  },
+  "scenarioCoverage": {
+    "access": {
+      "basic": {
+        "projectedScenarioEdges": 1,
+        "projectedScenarioNodes": 2
+      },
+      "sa": {
+        "projectedScenarioEdges": 3,
+        "projectedScenarioNodes": 5
+      },
+      "sc": {
+        "projectedScenarioEdges": 5,
+        "projectedScenarioNodes": 5
+      }
+    },
+    "discovery": {
+      "basic": {
+        "projectedScenarioEdges": 2,
+        "projectedScenarioNodes": 3
+      },
+      "sa": {
+        "projectedScenarioEdges": 3,
+        "projectedScenarioNodes": 5
+      },
+      "sc": {
+        "projectedScenarioEdges": 0,
+        "projectedScenarioNodes": 5
+      }
+    },
+    "direct-consumption": {
+      "basic": {
+        "projectedScenarioEdges": 0,
+        "projectedScenarioNodes": 2
+      },
+      "sa": {
+        "projectedScenarioEdges": 2,
+        "projectedScenarioNodes": 4
+      },
+      "sc": {
+        "projectedScenarioEdges": 7,
+        "projectedScenarioNodes": 9
+      }
+    },
+    "outcome-evidence": {
+      "basic": {
+        "projectedScenarioEdges": 0,
+        "projectedScenarioNodes": 2
+      },
+      "sa": {
+        "projectedScenarioEdges": 0,
+        "projectedScenarioNodes": 4
+      },
+      "sc": {
+        "projectedScenarioEdges": 6,
+        "projectedScenarioNodes": 8
+      }
+    },
+    "composition": {
+      "basic": {
+        "projectedScenarioEdges": 0,
+        "projectedScenarioNodes": 3
+      },
+      "sa": {
+        "projectedScenarioEdges": 0,
+        "projectedScenarioNodes": 5
+      },
+      "sc": {
+        "projectedScenarioEdges": 2,
+        "projectedScenarioNodes": 8
+      }
+    },
+    "conditional-pdep": {
+      "basic": {
+        "projectedScenarioEdges": 1,
+        "projectedScenarioNodes": 3
+      },
+      "sa": {
+        "projectedScenarioEdges": 1,
+        "projectedScenarioNodes": 4
+      },
+      "sc": {
+        "projectedScenarioEdges": 1,
+        "projectedScenarioNodes": 2
+      }
+    }
+  },
+  "deployedRepositoryParity": "NOT_VERIFIED",
+  "browser": "NOT_VERIFIED",
+  "fullDocusaurusBuild": "NOT_VERIFIED",
+  "sourceInspection": "LOCAL_RECONSTRUCTED_OVERLAYS",
+  "typescriptTranspileDiagnostics": "[]"
+}

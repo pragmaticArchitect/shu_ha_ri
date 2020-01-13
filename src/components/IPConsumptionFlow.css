@@ -42,3 +42,20 @@
 .ipcon-context-inspection{background:#eef7f5;border:1px solid #d3e5e1;padding:.65rem;border-radius:8px;margin:.7rem 0}.ipcon-context-inspection h4{font-size:.85rem;margin:.2rem 0}
 @media(max-width:900px){.ipcon-context-controls-basic{grid-template-columns:1fr 1fr}.ipcon-context-controls-basic .ipcon-family-context{grid-column:1/-1}}
 @media(max-width:570px){.ipcon-context-controls,.ipcon-context-controls-basic,.ipcon-context-pickers{grid-template-columns:1fr}.ipcon-context-details{grid-column:1}}
+
+/* D09-D08 E0: distinct non-colour focus cues, stable canonical labels. */
+.ipcon-projnode.ipcon-focus-moment{border-left:5px solid #2264b0!important;background:#edf4fd!important}
+.ipcon-projnode.ipcon-focus-scenario{border-left:5px dashed #a36a13!important;background:#fff7e9!important}
+.ipcon-projnode.ipcon-focus-both{border-left:5px double #633db3!important;background:#f2edff!important}
+.ipcon-focus-indicator{font-size:.68rem;color:#334155;font-weight:700;min-height:.9rem}
+.ipcon-projconnectors path.ipcon-focus-neither{stroke:#8895a5;opacity:.15;stroke-width:1.2}
+.ipcon-projconnectors path.ipcon-focus-moment{stroke:#2264b0;opacity:.88;stroke-width:2.5}
+.ipcon-projconnectors path.ipcon-focus-scenario{stroke:#a36a13;opacity:.88;stroke-width:2.5;stroke-dasharray:7 4}
+.ipcon-projconnectors path.ipcon-focus-both{stroke:#633db3;opacity:1;stroke-width:3.3}
+.ipcon-focus-filter{display:flex;flex-wrap:wrap;gap:1rem;border:1px solid var(--line);border-radius:6px;margin:.75rem 0 0;padding:.45rem .8rem}
+.ipcon-focus-filter legend{font-size:.82rem;font-weight:700;padding:0 .25rem}
+.ipcon-focus-filter label{font-size:.78rem;display:flex;align-items:center;gap:.3rem;margin:0}
+.ipcon-focus-filter input{width:auto}
+.ipcon-scenario-disclaimer,.ipcon-focus-legend{font-size:.79rem;color:var(--muted)}
+.ipcon-view-sc .ipcon-contextual-annotation{border-left:3px solid #8052a8}
+@media(prefers-reduced-motion:reduce){.ipcon-projnode,.ipcon-projconnectors path{transition:none!important}}
