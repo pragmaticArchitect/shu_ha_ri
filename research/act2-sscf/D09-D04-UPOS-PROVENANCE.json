@@ -1,0 +1,19 @@
+{
+  "archive": "BPS-18-11-2006.zip",
+  "references": [
+    "trade_signal/docs/upos/PVEP/pvep-consumption-experience-zone.md",
+    "trade_signal/docs/upos/PVEP/pvep-personas-and-actors.md",
+    "trade_signal/docs/upos/PVEP/pvep-overview.md"
+  ],
+  "sourceClaims": [
+    "CEP is Consumer Experience Plane within Consumption Experience Zone of PVEP",
+    "PCON is generic Product Consumer persona; actors and personas are distinct",
+    "Consumption experience is over Product output ports, not a redefinition of Product"
+  ],
+  "inferredDesignChoices": [
+    "Five illustrative persona options",
+    "Five illustrative consumption-experience options",
+    "Selective presentation annotations"
+  ],
+  "normativeAdoption": false
+}

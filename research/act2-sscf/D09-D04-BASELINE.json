@@ -1,0 +1,12 @@
+{
+  "source": "INFOPS-0.1-ACT2-VR-D08-Isolated-Corrective-Overlay-2019-11-21.zip",
+  "sourceFiles": {
+    "src/components/IPConsumptionFlowPlayer.tsx": "1a8e8d7cceb549e60eb821dc5feb8bb5d482b846c692f608f9105e463d3ed441",
+    "src/components/IPConsumptionFlow.css": "88bf2d363f202efabf1522b00267471dad270229b58006487e26ffff429ce563",
+    "src/data/IPConsumptionProjectionManifest.json": "74318edfcb943e2dc228aada3ae7b54ac850de70b1e1faa6ab12ed841e1a9dd9"
+  },
+  "deployedRepositoryParity": "NOT_VERIFIED",
+  "canonicalSourceFile": "src/data/IPConsumptionFlow.ts",
+  "canonicalSourceMutation": false,
+  "sourceReconciliation": "Local D08 overlay matched by exact bytes; live deployed repository unavailable"
+}

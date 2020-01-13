@@ -32,3 +32,13 @@
 @media(max-width:480px){.ipcon-consumergrid,.ipcon-outcomecards,.ipcon-salanes{grid-template-columns:1fr}.ipcon-scgroup>div{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.ipcon-projection *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media print{.ipcon-projconnectors{display:none}}
+
+/* ACT2-VR-D09-D04: bounded UPOS context annotations; canonical node identifiers unchanged. */
+.ipcon-context-controls{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.ipcon-family-context{display:flex;flex-direction:column;gap:.2rem}.ipcon-family-context strong{font-size:.8rem}.ipcon-family-context span{display:inline-block;width:max-content;border:1px solid #b6d9ce;background:#eaf7f3;border-radius:99px;padding:.2rem .65rem;font-size:.86rem}.ipcon-family-context small{color:var(--muted);font-size:.73rem}
+.ipcon-context-controls-basic{grid-template-columns:repeat(3,minmax(0,1fr))}.ipcon-context-controls p{grid-column:1/-1}
+.ipcon-context-details{grid-column:2;min-width:0}.ipcon-context-details summary{cursor:pointer;font-size:.84rem;font-weight:650}.ipcon-context-pickers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin-top:.8rem}
+.ipcon-contextual-annotation{display:block;font-style:normal;font-size:.72rem!important;line-height:1.35;color:#105d56;background:#e9f5f2;padding:.35rem .45rem;border-radius:5px;overflow-wrap:anywhere}
+.ipcon-context-inspection{background:#eef7f5;border:1px solid #d3e5e1;padding:.65rem;border-radius:8px;margin:.7rem 0}.ipcon-context-inspection h4{font-size:.85rem;margin:.2rem 0}
+@media(max-width:900px){.ipcon-context-controls-basic{grid-template-columns:1fr 1fr}.ipcon-context-controls-basic .ipcon-family-context{grid-column:1/-1}}
+@media(max-width:570px){.ipcon-context-controls,.ipcon-context-controls-basic,.ipcon-context-pickers{grid-template-columns:1fr}.ipcon-context-details{grid-column:1}}

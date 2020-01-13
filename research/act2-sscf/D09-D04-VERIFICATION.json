@@ -1,0 +1,533 @@
+{
+  "status": "ISOLATED_D09_PACKAGE_PREPARED_OWNER_ACCEPTANCE_NOT_ESTABLISHED",
+  "classification": "EXPERIMENTAL_E0",
+  "baseline": "VR-D08 isolated source archive, exact hashes",
+  "deployedRepositoryParity": "NOT_VERIFIED",
+  "checks": {
+    "fixed_information_product_presentation": true,
+    "cep_term_upos": true,
+    "persona_experience_separate": true,
+    "no_claimed_binding": true,
+    "g0_three_annotations": true,
+    "sa_lanes_preserved": true,
+    "sc_stable_labels": true,
+    "upstream_provenance": true,
+    "projection_preserved": true,
+    "no_canonical_source_replacement": true,
+    "no_route_or_nav_targets": true,
+    "current_presentation_syntactic": true,
+    "guard_dry_run_passes": true,
+    "guard_rejects_tampered_source": true,
+    "typescript_transpilation": true,
+    "upos_direct_source": true
+  },
+  "typescriptOutput": "TSX/TS transpilation PASS",
+  "summary": {
+    "acceptanceCriteriaTotal": 78,
+    "PASS": 0,
+    "FAIL": 0,
+    "NOT_VERIFIED": 78
+  },
+  "criteria": [
+    {
+      "id": "PC-AC01",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC02",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC03",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC04",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC05",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC06",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC07",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC08",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC09",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC10",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC11",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC12",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC13",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC14",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC15",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "PC-AC16",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC01",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC02",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC03",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC04",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC05",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC06",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC07",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC08",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC09",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC10",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC11",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-G0-AC12",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC01",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC02",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC03",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC04",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC05",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC06",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC07",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC08",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC09",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC10",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC11",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SA-AC12",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC01",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC02",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC03",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC04",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC05",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC06",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC07",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC08",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC09",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC10",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC11",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC12",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC13",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-SC-AC14",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC01",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC02",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC03",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC04",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC05",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC06",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC07",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC08",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC09",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC10",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC11",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-XV-AC12",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "D09 package does not independently re-execute full previously approved criterion; VR-D08 historical report preserved separately. Baseline integration/browser/owner acceptance not established."
+    },
+    {
+      "id": "VR-D09-AC01",
+      "result": "NOT_VERIFIED",
+      "evidence": [
+        "fixed_information_product_presentation"
+      ],
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC02",
+      "result": "NOT_VERIFIED",
+      "evidence": [
+        "no_canonical_source_replacement",
+        "projection_preserved"
+      ],
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC03",
+      "result": "NOT_VERIFIED",
+      "evidence": [
+        "cep_term_upos",
+        "upos_direct_source"
+      ],
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC04",
+      "result": "NOT_VERIFIED",
+      "evidence": [
+        "persona_experience_separate"
+      ],
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC05",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC06",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC07",
+      "result": "NOT_VERIFIED",
+      "evidence": [
+        "g0_three_annotations"
+      ],
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC08",
+      "result": "NOT_VERIFIED",
+      "evidence": [
+        "sa_lanes_preserved"
+      ],
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC09",
+      "result": "NOT_VERIFIED",
+      "evidence": [
+        "sc_stable_labels"
+      ],
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC10",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC11",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    },
+    {
+      "id": "VR-D09-AC12",
+      "result": "NOT_VERIFIED",
+      "evidence": null,
+      "limitation": "Static subchecks may pass, but full criterion includes semantic/UI/operational limitations, and required browser or target integration evidence is absent."
+    }
+  ],
+  "engineeringGates": {
+    "G1": "PASS_LOCAL_SOURCE_GUARD",
+    "G2": "NOT_VERIFIED_BROWSER_VISUAL",
+    "G3": "NOT_VERIFIED_INDEPENDENT_SEMANTIC_REVIEW",
+    "G4": "NOT_VERIFIED_BROWSER_BEHAVIOUR",
+    "G5": "NOT_VERIFIED_DEPLOYED_INTEGRATION",
+    "G6": "PASS_EVIDENCE_CLASSIFICATION"
+  },
+  "limitations": [
+    "No authoritative live repository snapshot independently compared",
+    "No full Docusaurus installation or browser screenshot runs",
+    "No owner acceptance or deployment authorization",
+    "Existing 66 criteria not automatically passed",
+    "No actual Product contract/output-port binding or entitlement proved"
+  ],
+  "historicalD08Report": "VR-D08-VERIFICATION.json in separate 2019-11-21 package (unaltered)"
+}
