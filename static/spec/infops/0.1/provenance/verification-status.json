@@ -1,0 +1,19 @@
+{
+  "activity": "AC02-CB06-R01",
+  "packageStatus": "ISOLATED_REVISED_CANDIDATE_AWAITING_OWNER_DISPOSITION",
+  "scope": "archive integrity, source preservation except approved additive sidebar, 13-file relocation map, JSON syntax, link/path checks and sidebar syntax; Docusaurus build not executed",
+  "sourceArchiveSHA256": "f25054398f3ed618294adecee133c1db49f4dcc9b44e15d87db9937c9aca3393",
+  "checks": {},
+  "PV01_PV12": "CANDIDATE_UNEXECUTED_AS_COMPLETE_APPROVED_SUITE",
+  "IR01_IR10": "CANDIDATE_UNEXECUTED_AS_COMPLETE_APPROVED_SUITE",
+  "E1E2ProductExecutions": 0,
+  "buildRun": false,
+  "liveDeploymentParity": "NOT_VERIFIED",
+  "sourceExactCertification": "NOT_ESTABLISHED",
+  "normativeRelease": "NOT_AUTHORIZED",
+  "sourceManifest": "source-manifest.json",
+  "A01Layout": "docs/spec-reference/0.1/ Markdown; static/spec/infops/0.1/ non-Markdown",
+  "originalEntryChanges": [
+    "shu_ha_ri/sidebars.js"
+  ]
+}

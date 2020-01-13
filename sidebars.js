@@ -5,6 +5,21 @@ module.exports = {
     {type: 'category', label: 'Specification programme', items: [
       'specification/overview','specification/status','specification/roadmap',
     ]},
+    {type: 'category', label: 'Specification Reference — 0.1 (Non-Normative E0 Draft)', items: [
+      'spec-reference/0.1/index',
+      'spec-reference/0.1/package-guide',
+      'spec-reference/0.1/01-definition-and-qualification',
+      'spec-reference/0.1/02-ontology-and-responsibility',
+      'spec-reference/0.1/03-infoprod-contract-candidate',
+      'spec-reference/0.1/04-realization-and-interoperability',
+      'spec-reference/0.1/05-examples-conformance-research',
+      'spec-reference/0.1/06-release-readiness-and-holds',
+      {type: 'category', label: 'Provenance and limitations', items: [
+        'spec-reference/0.1/provenance/owner-disposition-register',
+        'spec-reference/0.1/provenance/content-traceability',
+        'spec-reference/0.1/provenance/discrepancy-register',
+      ]},
+    ]},
     {type: 'category', label: 'Foundations & authority', items: [
       'foundations/authority-map','foundations/crude-oil-to-driver-teaching-analogy',
       'ontology/overview','ontology/qualification-boundary',
