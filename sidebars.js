@@ -18,6 +18,7 @@ module.exports = {
         'spec-reference/0.1/provenance/owner-disposition-register',
         'spec-reference/0.1/provenance/content-traceability',
         'spec-reference/0.1/provenance/discrepancy-register',
+        'spec-reference/0.1/provenance/current-governance-checkpoint',
       ]},
     ]},
     {type: 'category', label: 'Foundations & authority', items: [
